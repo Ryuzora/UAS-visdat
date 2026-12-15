@@ -1,0 +1,19 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Dataset (mentah berisi NIK, nama, no HP, alamat) tidak diunggah ke GitHub
+src/datasets/
+
+# Draf notebook lama
+/preprocessing.ipynb
+
+# Gambar lama yang sudah tidak ada di dashboard
+_arsip_lama/
