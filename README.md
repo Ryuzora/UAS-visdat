@@ -6,6 +6,8 @@ Teknologi Informasi, Fakultas Teknik, Universitas Lambung Mangkurat
 
 Proyek ini mengolah data program Cek Kesehatan Gratis (CKG) Puskesmas Sungai Tabuk 1 periode 2 Januari sampai 29 Juni 2026, lalu menyajikannya dalam dashboard Tableau Public dan poster A3. Fokusnya warga usia produktif (15 sampai 64 tahun): seberapa banyak yang hipertensi, siapa yang paling berisiko, dan desa mana yang perlu didahulukan.
 
+Dashboard interaktif: [Tableau Public](https://public.tableau.com/app/profile/faqih.azma/viz/dashboardUAS_17959368841670/Dashboard1)
+
 ![Dashboard Tableau](export_tableau/00_Dashboard_Lengkap.png)
 
 ![Poster A3](screenshots/poster_a3.jpg)
